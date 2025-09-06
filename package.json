@@ -1,0 +1,23 @@
+{
+  "name": "easyscript-ls",
+  "version": "1.0.0",
+  "description": "Simple JavaScript-like programming language with .ls files",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "repl": "node main.js",
+    "test": "node test.js",
+    "example": "node main.js examples/main.ls"
+  },
+  "keywords": ["interpreter", "language", "javascript", "ls"],
+  "author": "Your Name",
+  "license": "MIT",
+  "files": [
+    "main.js",
+    "lexer.js", 
+    "parser.js",
+    "interpreter.js",
+    "examples/*.ls",
+    "utils/*.ls"
+  ]
+}
